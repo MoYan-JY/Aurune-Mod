@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "vip-cross-source-fallback",
+  "name": "VIP 试听跨源替代检索",
+  "version": "1.0.0",
+  "author": "Aurune External Mod",
+  "description": "可选外置功能 Mod：当当前平台账号非会员仅返回试听片段时，自动检索本地无损、NAS 与其他已登录平台的完整可播版本并提供一键切换。",
+  "kind": "feature_mod",
+  "capabilities": ["vip_cross_source_fallback"],
+  "badgeText": "VIP扩展",
+  "config": {
+    "autoPromptOnTrial": true,
+    "preferLocalLossless": true
+  }
+}

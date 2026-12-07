@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "lyric-pv-video-export",
+  "name": "双通道动态歌词 PV 导出",
+  "version": "1.0.0",
+  "author": "Aurune External Mod",
+  "description": "可选外置功能 Mod：为创作工坊解锁双通道动态歌词 PV 视频导出（免 FFmpeg 极速 MP4、RTX NVENC、ProRes 4444 透明 Alpha MOV、VP9 透明 WebM 与 16:9 / 9:16 / 1:1 安全区）。",
+  "kind": "feature_mod",
+  "capabilities": ["lyric_pv_export"],
+  "badgeText": "PV导出",
+  "config": {
+    "defaultFps": 60,
+    "defaultAspectRatio": "16:9"
+  }
+}
